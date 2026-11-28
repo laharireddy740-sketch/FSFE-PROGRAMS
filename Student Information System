@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Information System</title>
+
+    <!-- Internal CSS -->
+    <style>
+        h1 {
+            color: blue;
+            text-align: center;
+        }
+
+        /* External CSS styles included in this file */
+        body {
+            background-color: lightgray;
+        }
+
+        .student {
+            border: 2px solid black;
+            padding: 20px;
+            margin: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>College Student Information System</h1>
+
+    <div class="student">
+
+        <p style="color: red; font-weight: bold;">
+            Student Name: Spoorthi
+        </p>
+
+        <p>Roll Number: 101</p>
+        <p>Branch: CSIT</p>
+        <p>College: KLH University</p>
+
+    </div>
+
+</body>
+</html>

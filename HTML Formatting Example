@@ -1,0 +1,12 @@
+<html>
+<head>
+<Title>HTML Formatting Example</Title>
+</head>
+<body>
+  <h1>Welcome to HTML</h1>
+  <p>This is a <b>Bold Text</b></p>
+  <p>This is an <i>Italic Text</i></p>
+  <P>This is an <u>Underlined Text</u></P>
+  <p>This is a <s>Strikethrough Text</s></p>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<html>
+<head>
+<title>My College Timetable</title>
+</head>
+<body>
+<h1>Student Timetable</h1>
+<a href="https://www.google.com" target="_blank">Google</a>
+<table border="1">
+<tr>
+<th>Day</th>
+<th>P1</th>
+<th>P2</th>
+</tr>
+<tr>
+<td>Monday</td>
+<td>Maths</td>
+<td>Java</td>
+</tr>
+<tr>
+<td>Tuesday</td>
+<td>DSA</td>
+<td>English</td>
+</tr>
+<tr>
+<td>Wednesday</td>
+<td colspan="2">Lab</td>
+</tr>
+</table>
+</body>
+</html>
